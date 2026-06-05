@@ -14,3 +14,11 @@
     9092 (Clients)                     9093 (Controller)
          |                                   |
  Producers/Consumers                KRaft Metadata
+
+
+
+ ### Run
+
+```
+node scr/producer.js
+```
