@@ -1,3 +1,16 @@
 # Kafka Proof of Concept
+## Producers and Consumers with KRaft Controller
 
-- Go through the branches and view the seperate POCs
+
+                 +-------------------+
+                 | Kafka Node #1     |
+                 |                   |
+                 | Broker            |
+                 | Controller        |
+                 +---------+---------+
+                           |
+         +-----------------+-----------------+
+         |                                   |
+    9092 (Clients)                     9093 (Controller)
+         |                                   |
+ Producers/Consumers                KRaft Metadata
