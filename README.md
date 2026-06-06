@@ -12,13 +12,29 @@
          +-----------------+-----------------+
          |                                   |
     9092 (Clients)                     9093 (Controller)
-         |                                   |
- Producers/Consumers                KRaft Metadata
 
+##
 
+Producers/Consumers -> `9092 (Clients)`
 
- ### Run
+KRaft Metadata -> `9093 (Controller)`
+
+##
+
+### Run the Docker Compose
+
+```
+docker compose up -d
+```
+
+### Run the Producer
 
 ```
 node scr/producer.js
+```
+
+ ### Run the Consumer
+
+```
+node scr/consumer.js
 ```
